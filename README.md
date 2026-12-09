@@ -26,7 +26,7 @@ A flight controller software stack written in C++ to the MISRA C++:2023 guidelin
 
 | Parameter | Value | Details |
 | :--- | :--- | :--- |
-| MCU | ESP32-S2-Mini
+| MCU | ESP32-S2-Mini | |
 | Loop Frequency | 1 kHz | 1ms Loop Time (Task Priority 5) |
 | Sensor Protocol | I2C | 100kHz Standard-Mode |
 | PWM Output | 15 kHz | 12-bit Resolution (4096 steps) |
